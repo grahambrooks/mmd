@@ -1,0 +1,23 @@
+Cargo.lock
+  s_6a7400f05901ed::t_ada4bd1958e24c 131,133,153,155,165,167,298,300,671,673
+Cargo.toml
+  s_6a7400f05901ed::t_10ed985fd2bbdb 6
+rust-toolchain.toml
+  s_6a7400f05901ed::t_6e3e02d8ffa602 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "050410cc2ed37ed33b16c6f91a5461308a03be53",
+  "prompts": {},
+  "sessions": {
+    "s_6a7400f05901ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4accddb7-3a70-41f9-a455-cfbc9532a65c",
+        "model": "unknown"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
